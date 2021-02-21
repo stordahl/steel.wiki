@@ -20,3 +20,7 @@ These templates should meet the following requirements to be officially added to
 - [ ] Conditional rendering for different product types (variable products, digital products, etc)
 - [ ] Incorporate the CSS custom property based theme system found in [steel-template-gatsby](https://github.com/stordahl/steel-template-gatsby/blob/master/src/styles/globalStyle.js)
 - [ ] Create SEO Meta Tags on all pages
+
+## To have your template added...
+
+Simply submit a pull request on this repo adding your template to the list on this page and in the README
