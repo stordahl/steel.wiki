@@ -17,6 +17,6 @@ This road map is meant to provide a birds eye view of the Steel ecosystem and wi
 - [ ] Refining the Shipping experience is top of the list for the future of plugins and the Studio
 - [ ] The largest push for community contributions should be an array of steel-templates that cover the gambit of Javascript frameworks
   - However, before these are created, there should be a guide or list of requirements for templates covering topics like incorporating the CSS variables theme system seen in [steel-template-gatsby](https://github.com/stordahl/steel-template-gatsby/blob/master/src/styles/globalStyle.js)
-- [ ] Less related to the code based, I'd love to create a documentation site for Steel walking through 
+- [ ] Less related to the code based, I'd love to create a documentation site for Steel walking through the whole process of creating a Steel site
 
 
