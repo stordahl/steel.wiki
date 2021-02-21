@@ -1,9 +1,15 @@
-**Steel Templates** are base frontends used to build new custom sites. These templates should meet the following requirements to be officially added to the Steel ecosystem
+**Steel Templates** are base frontends used to build new custom sites. There should only be one Steel Template for any given front-end framework; if one already exists, please contribute to it rather than creating a new one from scratch! 
+
+Current Steel Templates include...
+- [steel-template-gatsby](https://github.com/stordahl/steel-template-gatsby)
+
+These templates should meet the following requirements to be officially added to the Steel ecosystem
 
 # Basics
 
 - [ ] Template must be hosted on Github and fit the naming convention — steel-template-{framework}
 - [ ] Provide a simple way to connect to both Sanity & Snipcart
+- [ ] Keep styling simple, mainly focusing on layout, to provide a good starting point to build a new website
 - [ ] The following components...
   - A main shop page 
   - A single product page
