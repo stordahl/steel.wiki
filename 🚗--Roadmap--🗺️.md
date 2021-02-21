@@ -12,7 +12,6 @@ This road map is meant to provide a birds eye view of the Steel ecosystem and wi
 
 - [ ] A beta version of a **discounts plugin** is in development and should be release by the **end of February** 
 - [ ] **steel-template-gatsby** will be getting updated to use [gatsby-plugin-snipcart-advanced](https://www.gatsbyjs.com/plugins/gatsby-plugin-snipcart-advanced/) within the **next few days**
-- [ ] 
 
 ## On the Docket
 - [ ] Refining the Shipping experience is top of the list for the future of plugins and the Studio
