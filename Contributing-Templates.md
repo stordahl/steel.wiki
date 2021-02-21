@@ -1,4 +1,4 @@
-Steel Templates are base frontends used to build new custom sites. These templates should meet the following requirements to be officially added to the Steel ecosystem
+**Steel Templates** are base frontends used to build new custom sites. These templates should meet the following requirements to be officially added to the Steel ecosystem
 
 # Basics
 
