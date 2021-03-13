@@ -1,12 +1,13 @@
 This road map is meant to provide a birds eye view of the Steel ecosystem and will remain rather vague for brevity. Each Steel component in the ecosystem will have its own Roadmap where you can find further details and plans. 
 
 ## Current Releases 📦
-| Category | Name | Version |
-|----------|------|---------|
-| Studio | [steel-studio](https://github.com/stordahl/steel-studio) | v.1.0.0 |
-| Templates | [steel-template-gatsby](https://github.com/stordahl/steel-template-gatsby) | v.1.2.0 |
-| Plugins | [sanity-plugin-snipcart-orders](https://github.com/stordahl/sanity-plugin-snipcart-orders) | v.1.0.0 |
-|         | [sanity-plugin-snipcart-bestsellers](https://github.com/stordahl/sanity-plugin-snipcart-bestsellers) | v.1.0.0 |
+
+ Category | Name | Version 
+----------|------|---------
+ Studio | [steel-studio](https://github.com/stordahl/steel-studio) | v.1.0.0 
+ Templates | [steel-template-gatsby](https://github.com/stordahl/steel-template-gatsby) | v.1.2.0 
+ Plugins | [sanity-plugin-snipcart-orders](https://github.com/stordahl/sanity-plugin-snipcart-orders) | v.1.0.0 
+|         | [sanity-plugin-snipcart-bestsellers](https://github.com/stordahl/sanity-plugin-snipcart-bestsellers) | v.1.0.0 
 
 ## Currently in Development
 
