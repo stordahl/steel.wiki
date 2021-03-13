@@ -22,4 +22,4 @@ Steel Templates are base frontends used to build new custom sites. These templat
 ⚠️ *Disclaimer* ⚠️
 The information represented here is over arching & if you're looking for more specifics, check the individual repositories for each component of the Steel ecosystem. 
 
-Steel is proudly sponsored by Snipcart's Community Support program
+**Steel** is proudly funded through Snipcart's Community Sponsorship Program
