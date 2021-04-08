@@ -14,6 +14,7 @@ These templates should meet the following requirements to be officially added to
   - A main shop page 
   - A single product page
   - A header with access/ navigation to the cart
+- [ ] *EXPERIMENTAL:* include a steel-config.js file in `/src` that contains the Sanity Project ID & Dataset, as well as the Snipcart Public key & site title. 
 
 # Nice to Have
 
